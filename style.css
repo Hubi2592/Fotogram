@@ -1,0 +1,204 @@
+/* Grundlayout */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(9, 10, 75);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 64px;
+    padding-bottom: 60px;
+}
+
+/* Header */
+header {
+    background-color: rgb(10, 56, 73);
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header_logo img {
+    width: 180px;
+}
+
+/* Main */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.content {
+    max-width: 1440px;
+    width: 100%;
+    padding: 24px;
+}
+
+/* Galerie */
+.photo_gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.photo_gallery img {
+    height: 200px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.photo_gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 5px lightblue;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(10, 56, 73);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Overlay Hintergrund */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Overlay Fenster */
+.overlayWindow {
+    position: relative;
+    width: 80vw;        
+    height: 80vh;
+    background-color: rgb(10, 56, 73);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    max-width: 1440px;
+}
+
+/* HEADER: Titel links, Close rechts */
+#overlayHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%; /* passt sich an Bildbreite an */
+    margin-bottom: 10px;
+}
+
+/* Titel */
+#imageTitle {
+    color: white;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgba(0,0,0,0.5);
+    padding: 6px 12px;
+    border-radius: 15px;
+    user-select: none;
+}
+
+/* Bild im Overlay */
+#overlayImg {
+    width: 80%;         
+    height: 80%;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+#overlayFooter {
+    position: absolute;
+    bottom: 20px;
+    width: 80%;
+    max-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+#imageCounter {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 16px;
+}
+
+.icon-btn {
+    width: 60px;
+    height: 60px;
+    border: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+/* Close Button */
+.close {
+    width: 36px;
+    height: 36px;
+    background-image: url("./assets/closebtn=default.png");
+}
+
+.close:hover {
+    background-image: url("./assets/closebtn=Hover.png");
+}
+
+.close:active {
+    background-image: url("./assets/closebtn=while pressing.png");
+}
+
+/* Linker Pfeil */
+.left {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    background-image: url("./assets/arrow-default.png");
+    transform: rotate(180deg);
+}
+
+.left:hover {
+    background-image: url("./assets/arrow-hover.png");
+    transform: rotate(180deg);
+}
+
+/* Rechter Pfeil */
+.right {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background-image: url("./assets/arrow-default.png");
+}
+
+.right:hover {
+    background-image: url("./assets/arrow-hover.png");
+}
+
+

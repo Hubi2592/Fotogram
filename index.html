@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogram</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="header_content">
+            <div class="header_logo">
+                <img src="./assets/Capa_1.png" alt="Fotogram Logo">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="content">
+            <h1>Your personal photo album</h1>
+            <section class="photo_gallery">
+                <!-- Bilder werden per JS eingefügt -->
+            </section>
+        </div>
+    </main>
+
+    <!-- Overlay Fenster -->
+    <div id="overlay" class="overlay hidden">
+        <div class="overlayWindow">
+            <div id="overlayHeader">
+            <div id="imageTitle"></div>
+           <button id="closeBtn" class="icon-btn close"></button>
+            </div>
+            <img id="overlayImg" src="" alt="Großansicht">
+            <div id="overlayFooter">
+                 <button id="prevBtn" class="icon-btn left"></button>
+                 <div id="imageCounter"></div>
+                <button id="nextBtn" class="icon-btn right"></button>
+            </div>              
+        </div>
+    </div>
+
+    <footer>
+        <img src="./assets/Logo.png" alt="">
+        <p>&copy; 2026 Fotogram. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
