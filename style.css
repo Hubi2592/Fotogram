@@ -201,4 +201,58 @@ footer {
     background-image: url("./assets/arrow-hover.png");
 }
 
+@media(max-width: 760px) {
+    .overlayWindow {
+        width: 90vw;
+        height: 80vh;
+    }
+    .overlayWindow #overlayImg {
+        width: 90%;
+        height: 80%;
+        border-radius: 15px;
+    }
+    
+}
+@media(max-width: 600px) {
+    .overlayWindow {
+        width: 95vw;
+        height: 60vh;
+    }
+    .overlayWindow #overlayImg {
+        width: 90%;
+        height: 70%;
+        border-radius: 15px;
+    }
+    
+}
 
+@media(max-width: 500px) {
+
+    h1 {
+        font-size: 48px;
+        padding-bottom: 30px;
+    }
+
+    .photo_gallery img {
+        height: 150px;
+    }
+
+}
+@media(max-width: 400px) {
+    h1 {
+        font-size: 40px;
+        padding-bottom: 20px;
+    }
+    .photo_gallery img {
+        height: 120px;
+    }
+
+     .overlayWindow {
+        width: 90vw;
+        height: 50vh;
+    }
+    .overlayWindow #overlayImg {
+        width: 80%;
+        height: 70%;
+    }
+}
