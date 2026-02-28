@@ -58,6 +58,12 @@ closeBtn.addEventListener("click", () => {
     overlay.classList.add("hidden");
 });
 
+overlay.addEventListener("click", (e) => {
+    if (e.target === overlay) {
+        overlay.classList.add("hidden");
+    }
+});
+
 /* ---------------- Pfeile ---------------- */
 prevBtn.addEventListener("click", () => {
     currentIndex = (currentIndex - 1 + images.length) % images.length;
