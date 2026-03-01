@@ -17,12 +17,17 @@ let currentIndex = 0;
 
 // Galerie erzeugen
 function renderGallery() {
-    const gallery = document.querySelector(".photo_gallery");
-
+    const gallery = document.getElementById("gallery");
+    let fileName = images[currentIndex].split("/").pop().split(".")[0];
     for (let index = 0; index < images.length; index++) {
         gallery.innerHTML += `
-            <img src="${images[index]}" loading="lazy" onclick="openImage(${index})">
+            <img src="${images[index]}" 
+            loading="lazy" 
+            onclick="openImage(${index})"
+             alt="${fileName}"
+             tabindex="0"> 
         `;
+        
     };
 }
 
@@ -78,7 +83,16 @@ function handleKey(event) {
         previousImage();
     } else if (event.key === "Escape") {
         closeOverlay();
+    } else if (event.key === "Enter") {
+        openImage(currentIndex);}   
+
+
+}
+
+// Klick außerhalb des Overlays schließt es
+function clickOutside(event) {
+    const overlay = document.getElementById("overlay");
+    if (event.target === overlay) {
+        closeOverlay();
     }
 }
-// Start
-renderGallery();

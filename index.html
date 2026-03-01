@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body onload="renderGallery()">
 
     <header>
         <div class="header_content">
@@ -17,27 +17,27 @@
         </div>
     </header>
 
-    <main>
-        <div class="content">
+    <main >
+        <div class="content" onkeydown="handleKey(event)">
             <h1>Your personal photo album</h1>
-            <section class="photo_gallery">
+            <section class="photo_gallery" id="gallery">
                 <!-- Bilder werden per JS eingefügt -->
             </section>
         </div>
     </main>
 
     <!-- Overlay Fenster -->
-    <div id="overlay" class="overlay hidden"onkeydown="handleKey(event)" tabindex="-1">
+    <div id="overlay" class="overlay hidden"onkeydown="handleKey(event)" tabindex="-1" onclick="clickOutside(event)">
         <div class="overlayWindow">
             <div id="overlayHeader">
             <div id="imageTitle"></div>
-           <button id="closeBtn" class="icon-btn close" onclick="closeOverlay()"></button>
+           <button id="closeBtn" class="icon-btn close" onclick="closeOverlay()" aria-label="Close Window"></button>
             </div>
-            <img id="overlayImg" src="" alt="Großansicht">
+            <img id="overlayImg" src="" alt="Focused Image">
             <div id="overlayFooter">
-                 <button id="prevBtn" class="icon-btn left" onclick="previousImage()"></button>
+                 <button id="prevBtn" class="icon-btn left" onclick="previousImage()" aria-label="Previous Image"></button>
                  <div id="imageCounter"></div>
-                <button id="nextBtn" class="icon-btn right" onclick="nextImage()"></button>
+                <button id="nextBtn" class="icon-btn right" onclick="nextImage()" aria-label="Next Image"></button>
             </div> 
 
         </div>

@@ -204,7 +204,7 @@ footer {
 @media(max-width: 760px) {
     .overlayWindow {
         width: 90vw;
-        height: 80vh;
+        height: 70vh;
     }
     .overlayWindow #overlayImg {
         width: 90%;
