@@ -19,11 +19,11 @@ let currentIndex = 0;
 function renderGallery() {
     const gallery = document.querySelector(".photo_gallery");
 
-    images.forEach((src, index) => {
+    for (let index = 0; index < images.length; index++) {
         gallery.innerHTML += `
-            <img src="${src}" loading="lazy" onclick="openImage(${index})">
+            <img src="${images[index]}" loading="lazy" onclick="openImage(${index})">
         `;
-    });
+    };
 }
 
 
@@ -46,6 +46,8 @@ function openImage(index) {
     currentIndex = index;
     updateOverlay();
     document.getElementById("overlay").classList.remove("hidden");
+    const overlay = document.getElementById("overlay");
+    overlay.focus();
 }
 
 
@@ -67,7 +69,16 @@ function previousImage() {
     currentIndex = (currentIndex - 1 + images.length) % images.length;
     updateOverlay();
 }
-
-
+    
+// Tastatursteuerung
+function handleKey(event) {
+    if (event.key === "ArrowRight") {
+        nextImage();
+    } else if (event.key === "ArrowLeft") {
+        previousImage();
+    } else if (event.key === "Escape") {
+        closeOverlay();
+    }
+}
 // Start
 renderGallery();

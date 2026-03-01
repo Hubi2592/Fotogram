@@ -27,7 +27,7 @@
     </main>
 
     <!-- Overlay Fenster -->
-    <div id="overlay" class="overlay hidden">
+    <div id="overlay" class="overlay hidden"onkeydown="handleKey(event)" tabindex="-1">
         <div class="overlayWindow">
             <div id="overlayHeader">
             <div id="imageTitle"></div>
@@ -38,7 +38,8 @@
                  <button id="prevBtn" class="icon-btn left" onclick="previousImage()"></button>
                  <div id="imageCounter"></div>
                 <button id="nextBtn" class="icon-btn right" onclick="nextImage()"></button>
-            </div>              
+            </div> 
+
         </div>
     </div>
 
