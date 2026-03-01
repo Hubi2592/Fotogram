@@ -31,13 +31,13 @@
         <div class="overlayWindow">
             <div id="overlayHeader">
             <div id="imageTitle"></div>
-           <button id="closeBtn" class="icon-btn close"></button>
+           <button id="closeBtn" class="icon-btn close" onclick="closeOverlay()"></button>
             </div>
             <img id="overlayImg" src="" alt="Großansicht">
             <div id="overlayFooter">
-                 <button id="prevBtn" class="icon-btn left"></button>
+                 <button id="prevBtn" class="icon-btn left" onclick="previousImage()"></button>
                  <div id="imageCounter"></div>
-                <button id="nextBtn" class="icon-btn right"></button>
+                <button id="nextBtn" class="icon-btn right" onclick="nextImage()"></button>
             </div>              
         </div>
     </div>
